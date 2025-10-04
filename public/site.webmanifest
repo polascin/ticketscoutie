@@ -1,0 +1,53 @@
+{
+  "name": "TicketScoutie - Smart Football Ticket Monitoring",
+  "short_name": "TicketScoutie",
+  "description": "Never miss your favourite football matches again. Get instant alerts when tickets become available for Premier League, Champions League and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-GB",
+  "categories": ["sports", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticketscoutie-favicon.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticketscoutie-logo-new.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your ticket alerts and preferences",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticketscoutie-favicon.png",
+          "sizes": "32x32"
+        }
+      ]
+    },
+    {
+      "name": "Pricing",
+      "short_name": "Pricing",
+      "description": "View subscription plans",
+      "url": "/pricing",
+      "icons": [
+        {
+          "src": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticketscoutie-favicon.png",
+          "sizes": "32x32"
+        }
+      ]
+    }
+  ]
+}

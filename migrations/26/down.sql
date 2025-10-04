@@ -1,0 +1,4 @@
+
+DROP INDEX idx_paypal_webhook_events_processed;
+DROP INDEX idx_paypal_webhook_events_order_id;
+DROP TABLE paypal_webhook_events;
