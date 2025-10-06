@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#059669" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Ticket Scoutie - Smart Football Ticket Monitoring</title>
+    <meta name="title" content="Ticket Scoutie - Smart Football Ticket Monitoring" />
+    <meta name="description" content="Never miss your favourite football matches again. Get instant alerts when tickets become available for Premier League, Champions League and more. Smart automation for serious fans." />
+    <meta name="keywords" content="football tickets, Premier League tickets, Champions League tickets, ticket alerts, automated ticket purchase, football ticket monitoring, Manchester United tickets, Liverpool tickets, Arsenal tickets" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Ticket Scoutie" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ticketscoutie.mocha.app/" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ticketscoutie.mocha.app/" />
+    <meta property="og:title" content="Ticket Scoutie - Smart Football Ticket Monitoring" />
+    <meta property="og:description" content="Never miss your favourite football matches again. Get instant alerts when tickets become available for Premier League, Champions League and more." />
+    <meta property="og:image" content="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ticket Scoutie Logo - Football Ticket Monitoring Service" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="Ticket Scoutie" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://ticketscoutie.mocha.app/" />
+    <meta property="twitter:title" content="Ticket Scoutie - Smart Football Ticket Monitoring" />
+    <meta property="twitter:description" content="Never miss your favourite football matches again. Get instant alerts when tickets become available for Premier League, Champions League and more." />
+    <meta property="twitter:image" content="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png" />
+    <meta property="twitter:image:alt" content="Ticket Scoutie Logo - Football Ticket Monitoring Service" />
+    
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-favicon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    
+    <!-- Google Analytics (GA4) - Controlled by ConsentManager -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DRG9NWX9GE" data-cmp-ab="1"></script>
+    <script data-cmp-ab="1">
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DRG9NWX9GE', {
+        'anonymize_ip': true,
+        'respect_dnt': true,
+        'allow_google_signals': false,
+        'cookie_flags': 'secure;samesite=strict'
+      });
+    </script>
+    
+    <!-- Performance and SEO -->
+    <meta name="preconnect" href="https://fonts.googleapis.com" />
+    <meta name="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="dns-prefetch" href="https://mocha-cdn.com" />
+    
+    <!-- Resource Hints -->
+    <link rel="preload" href="https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png" as="image" type="image/png" fetchpriority="high" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Ticket Scoutie",
+      "description": "Smart football ticket monitoring service for Premier League, Champions League and European matches",
+      "url": "https://ticketscoutie.mocha.app/",
+      "logo": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "category": "Sports Ticket Monitoring",
+        "priceCurrency": "GBP"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ticket Scoutie",
+        "logo": "https://mocha-cdn.com/019994c4-0073-7632-8679-d050fdecfe39/ticket-scoutie-logo.png"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/react-app/main.tsx"></script>
+    
+    <!-- ConsentManager temporarily disabled to prevent blocking homepage -->
+    <!-- <script type="text/javascript" data-cmp-ab="1" src="https://cdn.consentmanager.net/delivery/autoblocking/179173f882b0b.js" data-cmp-host="c.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="0"></script> -->
+    
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js')
+            .then(function(registration) {
+              console.log('ServiceWorker registration successful');
+            })
+            .catch(function(err) {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,518 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* Root variables */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Base styles */
+* {
+  @apply border-gray-200;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply text-gray-900 bg-gray-50;
+}
+
+/* Glass effect styles */
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md;
+}
+
+.glass-input {
+  @apply bg-white/80 backdrop-blur-sm border border-gray-200 rounded-lg;
+}
+
+.glass-gradient-emerald {
+  @apply bg-gradient-to-br from-emerald-50/80 to-teal-50/80 backdrop-blur-sm border border-emerald-200/50;
+}
+
+/* Button styles */
+.btn-primary {
+  @apply inline-flex items-center px-6 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl hover:from-emerald-700 hover:to-teal-700 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-emerald-500/30;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center px-6 py-3 bg-white border-2 border-gray-200 text-gray-700 font-semibold rounded-xl hover:bg-gray-50 hover:border-gray-300 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-gray-500/20;
+}
+
+/* Animation classes */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.5);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Enhanced hover effects */
+.hover\:scale-102:hover {
+  transform: scale(1.02);
+}
+
+/* Footer styles */
+.footer-enhanced {
+  @apply bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900;
+  position: relative;
+}
+
+.footer-enhanced::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, 
+    rgba(16, 185, 129, 0.1) 0%, 
+    rgba(20, 184, 166, 0.1) 25%, 
+    rgba(59, 130, 246, 0.1) 50%, 
+    rgba(139, 92, 246, 0.1) 75%, 
+    rgba(16, 185, 129, 0.1) 100%);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  pointer-events: none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gradient-to-b from-emerald-400 to-teal-500 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply from-emerald-500 to-teal-600;
+}
+
+/* Focus styles for accessibility */
+.focus-visible:focus-visible {
+  @apply outline-none ring-4 ring-emerald-500/30;
+}
+
+/* Loading shimmer effect */
+.shimmer {
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0) 0%, 
+    rgba(255, 255, 255, 0.2) 20%, 
+    rgba(255, 255, 255, 0.5) 60%, 
+    rgba(255, 255, 255, 0));
+  background-size: 200px 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+/* Custom utilities */
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.text-shadow-lg {
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive text adjustments */
+@media (max-width: 640px) {
+  .text-responsive-sm {
+    @apply text-sm;
+  }
+  
+  .text-responsive-base {
+    @apply text-base;
+  }
+  
+  .text-responsive-lg {
+    @apply text-lg;
+  }
+}
+
+/* Print styles */
+@media print {
+  .glass-card,
+  .glass-nav,
+  .glass-input {
+    @apply bg-white border border-gray-300;
+  }
+  
+  .btn-primary,
+  .btn-secondary {
+    @apply bg-white border border-gray-400 text-gray-900;
+  }
+}
+
+/* Dark mode support (future-ready) */
+@media (prefers-color-scheme: dark) {
+  .dark-mode-ready {
+    @apply bg-gray-900 text-gray-100;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .glass-card {
+    @apply bg-white border-2 border-gray-900;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 border-2 border-blue-800;
+  }
+}
+
+/* Checkbox visibility fix - Override Tailwind's base reset */
+input[type="checkbox"] {
+  appearance: checkbox !important;
+  -webkit-appearance: checkbox !important;
+  -moz-appearance: checkbox !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  accent-color: #059669 !important;
+  cursor: pointer !important;
+  display: inline-block !important;
+  position: relative !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 2px solid #6b7280 !important;
+  border-radius: 4px !important;
+  background-color: white !important;
+  background-image: none !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: contain !important;
+  flex-shrink: 0 !important;
+  vertical-align: top !important;
+  color-adjust: exact !important;
+  forced-color-adjust: none !important;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #059669 !important;
+  border-color: #059669 !important;
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='m13.854 3.646-7.5 7.5a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L6 10.086l7.146-7.14a.5.5 0 0 1 .708.708z'/%3e%3c/svg%3e") !important;
+}
+
+input[type="checkbox"]:focus {
+  outline: 2px solid #10b981 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2) !important;
+}
+
+input[type="checkbox"]:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+/* Specific class for visible checkboxes */
+.checkbox-visible {
+  appearance: checkbox !important;
+  -webkit-appearance: checkbox !important;
+  -moz-appearance: checkbox !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  accent-color: #059669 !important;
+  cursor: pointer !important;
+  display: inline-block !important;
+  position: relative !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 2px solid #6b7280 !important;
+  border-radius: 4px !important;
+  background-color: white !important;
+  flex-shrink: 0 !important;
+  vertical-align: top !important;
+  transform: scale(1.1) !important;
+}
+
+.checkbox-visible:checked {
+  background-color: #059669 !important;
+  border-color: #059669 !important;
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='m13.854 3.646-7.5 7.5a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L6 10.086l7.146-7.14a.5.5 0 0 1 .708.708z'/%3e%3c/svg%3e") !important;
+}
+
+.checkbox-visible:focus {
+  outline: 2px solid #10b981 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Accessibility Enhancements */
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.sr-only.focus:not(.focus):not(:focus) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* Focus indicators for keyboard navigation */
+.keyboard-navigation *:focus {
+  outline: 2px solid #059669 !important;
+  outline-offset: 2px !important;
+  border-radius: 4px !important;
+}
+
+.focus-indicators-enabled *:focus-visible {
+  outline: 2px solid #059669 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.3) !important;
+}
+
+/* High contrast mode */
+.high-contrast {
+  filter: contrast(200%) brightness(120%);
+}
+
+.high-contrast .glass-card,
+.high-contrast .glass-nav,
+.high-contrast .glass-input {
+  background: white !important;
+  border: 2px solid black !important;
+  backdrop-filter: none !important;
+}
+
+.high-contrast .btn-primary {
+  background: black !important;
+  color: white !important;
+  border: 2px solid white !important;
+}
+
+.high-contrast .btn-secondary {
+  background: white !important;
+  color: black !important;
+  border: 2px solid black !important;
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-gradient,
+  .animate-pulse-glow,
+  .animate-spin,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+  
+  .hover\:scale-102:hover,
+  .hover\:scale-105:hover,
+  .hover\:scale-110:hover {
+    transform: none !important;
+  }
+  
+  .transition-all,
+  .transition-transform,
+  .transition-colors,
+  .transition-opacity {
+    transition: none !important;
+  }
+}
+
+.reduced-motion * {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Screen reader mode optimizations */
+.screen-reader-mode {
+  font-family: Arial, sans-serif !important;
+  line-height: 1.6 !important;
+}
+
+.screen-reader-mode * {
+  text-decoration: underline !important;
+}
+
+.screen-reader-mode .glass-card,
+.screen-reader-mode .glass-nav {
+  background: white !important;
+  backdrop-filter: none !important;
+}
+
+/* Skip links */
+.skip-links a {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #059669;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+  border-radius: 4px;
+}
+
+.skip-links a:focus {
+  top: 6px;
+}
+
+/* Improved focus indicators for interactive elements */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #059669;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.3);
+}
+
+/* Loading states with better accessibility */
+.loading {
+  position: relative;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  z-index: 10;
+}
+
+/* Better color contrast for text */
+.text-gray-500 {
+  color: #6b7280 !important;
+}
+
+.text-gray-600 {
+  color: #4b5563 !important;
+}
+
+/* Error states with better visibility */
+.error-state {
+  border: 2px solid #ef4444 !important;
+  background-color: #fef2f2 !important;
+}
+
+/* Success states */
+.success-state {
+  border: 2px solid #10b981 !important;
+  background-color: #ecfdf5 !important;
+}
+
+/* Warning states */
+.warning-state {
+  border: 2px solid #f59e0b !important;
+  background-color: #fffbeb !important;
+}
+
+/* High contrast checkbox improvements */
+.high-contrast input[type="checkbox"] {
+  border: 3px solid black !important;
+  background: white !important;
+}
+
+.high-contrast input[type="checkbox"]:checked {
+  background: black !important;
+  border-color: black !important;
+}
+
+/* Touch target improvements for mobile */
+@media (max-width: 768px) {
+  button,
+  a,
+  input,
+  select {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print,
+  .skip-links,
+  .accessibility-toolbar {
+    display: none !important;
+  }
+  
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+}
