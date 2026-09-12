@@ -8,7 +8,7 @@
     "@paypal/react-paypal-js": "^8.9.2",
     "@stripe/react-stripe-js": "^4.0.2",
     "@stripe/stripe-js": "^7.9.0",
-    "hono": "4.7.7",
+    "hono": "4.13.5",
     "lucide-react": "^0.510.0",
     "react": "19.0.0",
     "react-dom": "19.0.0",
