@@ -4,17 +4,17 @@
   "version": "0.0.0",
   "type": "module",
   "dependencies": {
-    "@hono/zod-validator": "^0.5.0",
+    "@hono/zod-validator": "^0.7.0",
     "@paypal/react-paypal-js": "^8.9.2",
     "@stripe/react-stripe-js": "^4.0.2",
     "@stripe/stripe-js": "^7.9.0",
-    "hono": "4.7.7",
+    "hono": "^4.12.0",
     "lucide-react": "^0.510.0",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-router": "^7.5.3",
     "stripe": "^18.5.0",
-    "zod": "^3.24.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.12.0",
@@ -24,7 +24,7 @@
     "@types/node": "22.14.1",
     "@types/react": "19.0.10",
     "@types/react-dom": "19.0.4",
-    "@vitejs/plugin-react": "4.4.1",
+    "@vitejs/plugin-react": "^5.0.4",
     "autoprefixer": "^10.4.21",
     "eslint": "9.25.1",
     "eslint-plugin-react-hooks": "5.2.0",
@@ -38,9 +38,9 @@
     "wrangler": "^4.33.0"
   },
   "scripts": {
-    "build": "tsc -b && vite build",
+    "build": "npm run cf-typegen && tsc -b && vite build",
     "cf-typegen": "wrangler types",
-    "check": "tsc && vite build && wrangler deploy --dry-run",
+    "check": "npm run cf-typegen && tsc && vite build && wrangler deploy --dry-run",
     "dev": "vite",
     "lint": "eslint ."
   }
